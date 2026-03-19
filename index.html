@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UniqueFitness</title>
+
+<style>
+body {
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    background: linear-gradient(to bottom, #fdfaf6, #f1ebe3);
+    color: #2d2d2d;
+}
+
+/* NAVIGATION */
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    background: #ffffffcc;
+    backdrop-filter: blur(10px);
+}
+nav a {
+    color: #2d2d2d;
+    text-decoration: none;
+    margin: 0 10px;
+    transition: 0.3s;
+}
+nav a:hover {
+    color: #b57aff;
+}
+
+/* HERO SECTION */
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+    animation: fadeIn 1.5s ease-in;
+}
+.hero h1 {
+    font-size: 2.8rem;
+}
+.sparkle {
+    color: #b57aff;
+}
+.subtle {
+    color: #8c7a6b;
+    font-style: italic;
+    margin-top: 10px;
+}
+
+/* BUTTON */
+.btn {
+    background: #b57aff;
+    padding: 12px 25px;
+    color: white;
+    text-decoration: none;
+    border-radius: 25px;
+    margin-top: 20px;
+    display: inline-block;
+    transition: 0.3s;
+}
+.btn:hover {
+    background: #9d5cff;
+    box-shadow: 0 5px 15px rgba(181,122,255,0.4);
+}
+
+/* SECTION */
+.section {
+    padding: 60px 20px;
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+    animation: fadeInUp 1.3s ease;
+}
+.section h2 {
+    margin-bottom: 20px;
+}
+.section p {
+    line-height: 1.7;
+    color: #5a4f44;
+}
+
+/* CONTACT CARD */
+.contact-card {
+    background: #ffffff;
+    margin: 40px auto;
+    padding: 30px;
+    border-radius: 20px;
+    max-width: 400px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: transparent;
+    color: #777;
+}
+
+/* ANIMATIONS */
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+@keyframes fadeInUp {
+    from {opacity: 0; transform: translateY(40px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <h2>UniqueFitness</h2>
+    <div>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="intake.html">Intake</a>
+        <a href="contact.html">Contact</a>
+    </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+    <h1>Train <span class="sparkle">Your Way</span></h1>
+    <p class="subtle">A personalized experience designed to align your body, mind, and confidence.</p>
+    <a class="btn" href="intake.html">Start Your Journey</a>
+</section>
+
+<!-- DESCRIPTION -->
+<section class="section">
+    <h2>Your Journey is Unique</h2>
+    <p>I design each training experience to support your goals—whether that’s strength, pole fitness, fat loss, or building confidence and clarity from within.</p>
+</section>
+
+<!-- CONTACT -->
+<section class="section">
+    <div class="contact-card">
+        <h2>Dominique Walker</h2>
+        <p>Independent Personal Trainer</p>
+        <p>Email: dwalkerPT@gmail.com</p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 UniqueFitness</p>
+</footer>
+
+</body>
+</html>

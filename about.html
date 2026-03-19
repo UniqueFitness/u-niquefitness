@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About - UniqueFitness</title>
+
+<style>
+body {
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    background: linear-gradient(to bottom, #fdfaf6, #f1ebe3);
+    color: #2d2d2d;
+}
+
+/* NAV */
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    background: #ffffffcc;
+    backdrop-filter: blur(10px);
+}
+nav a {
+    color: #2d2d2d;
+    text-decoration: none;
+    margin: 0 10px;
+    transition: 0.3s;
+}
+nav a:hover {
+    color: #b57aff;
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+    animation: fadeIn 1.5s ease-in;
+}
+.hero h1 {
+    font-size: 2.5rem;
+}
+.sparkle {
+    color: #b57aff;
+}
+.subtle {
+    color: #8c7a6b;
+    font-style: italic;
+    margin-top: 10px;
+}
+
+/* SECTION */
+.section {
+    padding: 60px 20px;
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+    animation: fadeInUp 1.3s ease;
+}
+.section h2 {
+    margin-bottom: 20px;
+}
+.section p {
+    line-height: 1.7;
+    color: #5a4f44;
+}
+
+/* CONTACT CARD */
+.contact-card {
+    background: #ffffff;
+    margin: 40px auto;
+    padding: 30px;
+    border-radius: 20px;
+    max-width: 400px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: transparent;
+    color: #777;
+}
+
+/* ANIMATIONS */
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+@keyframes fadeInUp {
+    from {opacity: 0; transform: translateY(40px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <h2>UniqueFitness</h2>
+    <div>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="intake.html">Intake</a>
+        <a href="contact.html">Contact</a>
+    </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+    <h1>About <span class="sparkle">UniqueFitness</span></h1>
+    <p class="subtle">Personalized training that empowers your body, mind, and confidence.</p>
+</section>
+
+<!-- DESCRIPTION -->
+<section class="section">
+    <h2>My Philosophy</h2>
+    <p>I believe that every client is unique, and every fitness journey should reflect that. I combine strength training, pole fitness, and wellness practices to help you reach your goals—whether that’s fat loss, muscle growth, or mental clarity.</p>
+</section>
+
+<section class="section">
+    <h2>Train Your Way</h2>
+    <p>With me, you get a program built around your body, your schedule, and your goals. I customize every session to ensure that you’re challenged, supported, and empowered—so you leave each workout feeling strong, confident, and aligned.</p>
+</section>
+
+<section class="section">
+    <h2>Why Work With Me?</h2>
+    <p>My approach blends expertise, creativity, and compassion. I focus not just on results you can see, but on building mental confidence and clarity, creating a holistic fitness experience that’s as enjoyable as it is effective.</p>
+</section>
+
+<!-- CONTACT -->
+<section class="section">
+    <div class="contact-card">
+        <h2>Dominique Walker</h2>
+        <p>Independent Personal Trainer</p>
+        <p>Email: dwalkerPT@gmail.com</p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 UniqueFitness</p>
+</footer>
+
+</body>
+</html>
